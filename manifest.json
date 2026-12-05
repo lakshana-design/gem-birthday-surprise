@@ -1,0 +1,9 @@
+{
+  "name": "A little surprise for Gem",
+  "short_name": "For Gem 💎",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fceaf1",
+  "theme_color": "#f7dce8",
+  "description": "A birthday scrapbook surprise for Haridhar."
+}

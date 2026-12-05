@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7dce8">
+<title>A little surprise for Gem 💎</title>
+<link rel="manifest" href="manifest.json">
+<style>
+:root{--pink:#f7dce8;--rose:#c96f91;--ink:#493747;--paper:#fffaf5;--lilac:#e9e0f4}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#fceaf1,#f4eefa);color:var(--ink);font-family:Georgia,serif}
+button,input{font:inherit}.screen{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:24px}
+.panel{width:min(100%,440px);background:rgba(255,250,245,.94);border:1px solid #fff;border-radius:28px;padding:28px 23px;box-shadow:0 18px 55px #9d6d8830;text-align:center}
+.sticker{font-size:42px}.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#b56d8b}
+h1{font-size:clamp(32px,9vw,46px);line-height:1.05;margin:12px 0;color:#8f4e70}
+.sub{font:15px/1.6 Arial,sans-serif;color:#806b79}
+input{width:100%;padding:15px;border:1px solid #e7c8d7;border-radius:14px;background:white;text-align:center;letter-spacing:5px;margin:15px 0;color:#493747}
+.btn{border:0;border-radius:999px;background:#bd6e91;color:white;padding:14px 22px;font:700 14px Arial,sans-serif;box-shadow:0 6px 15px #bd6e9140;cursor:pointer}
+.btn.secondary{background:#eadce9;color:#704d68;box-shadow:none}.hint{font:12px Arial,sans-serif;color:#a18a98;margin-top:14px}
+.hidden{display:none!important}.home{max-width:760px;margin:auto;padding:24px 16px 50px}
+.top{text-align:center;padding:26px 10px}.top h1{margin:8px 0}.tag{display:inline-block;background:#fff8f2;padding:7px 13px;border-radius:99px;font:12px Arial,sans-serif;color:#9b6580}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.polaroid{background:white;padding:10px 10px 16px;box-shadow:0 8px 22px #79566a22;transform:rotate(-2deg);border-radius:3px}
+.polaroid:nth-child(even){transform:rotate(2deg);margin-top:20px}
+.photo{height:170px;background:linear-gradient(135deg,#f4dce8,#e8e1f3);display:flex;align-items:center;justify-content:center;text-align:center;color:#966d85;font:13px Arial,sans-serif;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}.caption{text-align:center;padding-top:12px;font-size:15px}
+.section{background:#fffaf5;border:1px solid white;border-radius:24px;padding:22px;margin:22px 0;box-shadow:0 8px 24px #79566a12}
+.section h2{color:#965879;margin:0 0 10px;font-size:25px}.section p{font:15px/1.7 Arial,sans-serif;color:#765f6d}
+.letter{background:#fff5f7;border:1px dashed #d8a7bc;border-radius:16px;padding:20px;font:16px/1.8 Georgia,serif;white-space:pre-line}
+.songrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.disc{width:58px;height:58px;border-radius:50%;background:conic-gradient(#d78cac,#f4d9e6,#b99acb,#d78cac);display:grid;place-items:center;font-size:25px}
+footer{text-align:center;color:#9b8191;font:12px Arial,sans-serif;padding:15px}
+@media(max-width:390px){.photo{height:135px}.home{padding-inline:12px}.grid{gap:12px}}
+</style>
+</head>
+<body>
+<section class="screen" id="lock">
+ <div class="panel">
+  <div class="sticker">💌 💎</div>
+  <div class="eyebrow">a tiny surprise, made for you</div>
+  <h1>Hey, Gem!</h1>
+  <p class="sub">A little box of memories is waiting.<br>Only you know the secret code…</p>
+  <form id="unlockForm">
+   <input id="pass" type="password" inputmode="numeric" maxlength="12" placeholder="••••" aria-label="Secret password" required>
+   <button class="btn" type="submit">Unlock your surprise ✨</button>
+  </form>
+  <div class="hint" id="error">Made with lots of love ♡</div>
+ </div>
+</section>
+<main class="home hidden" id="surprise">
+ <header class="top">
+  <span class="tag">A LITTLE SCRAPBOOK FOR HARIDHAR S.</span>
+  <div style="font-size:38px;margin-top:16px">🎂 ✨ 💎</div>
+  <h1>Happy Birthday, Gem!</h1>
+  <p class="sub">A few favourite moments, a song, and a whole lot of love.</p>
+ </header>
+ <section class="section">
+  <h2>Our little memory wall 📸</h2>
+  <p>Tap the photo spaces in the project folder instructions to add your favourite pictures.</p>
+  <div class="grid">
+   <div class="polaroid"><div class="photo"><span>📷<br>Photo 1</span></div><div class="caption">The beginning ♡</div></div>
+   <div class="polaroid"><div class="photo"><span>📷<br>Photo 2</span></div><div class="caption">One for the memories</div></div>
+   <div class="polaroid"><div class="photo"><span>📷<br>Photo 3</span></div><div class="caption">Our kind of chaos</div></div>
+   <div class="polaroid"><div class="photo"><span>📷<br>Photo 4</span></div><div class="caption">Forever a favourite</div></div>
+  </div>
+ </section>
+ <section class="section">
+  <h2>A song for you 🎶</h2>
+  <div class="songrow"><div class="disc">♫</div><div style="flex:1;min-width:150px"><b>Unakaga</b><p style="margin:5px 0">From Bigil</p></div>
+   <a class="btn" style="text-decoration:none" href="https://www.youtube.com/results?search_query=Unakaga+Bigil+official+song" target="_blank" rel="noopener">Play the song ▶</a>
+  </div>
+  <p style="font-size:12px">Opens YouTube so the song can play from its official upload.</p>
+ </section>
+ <section class="section">
+  <h2>A little note 💌</h2>
+  <div class="letter">Dear Gem 💎,
+
+Happy Birthday! I hope this year brings you so many reasons to smile, new adventures, and memories worth keeping.
+
+Thank you for being you and for making ordinary moments feel special. Here's to more laughs, silly conversations, unforgettable days, and many more chapters of this friendship.
+
+You deserve all the happiness coming your way. Have the best birthday!
+
+With lots of love ♡</div>
+ </section>
+ <section class="section" style="text-align:center">
+  <div style="font-size:42px">🎉 🎈 🎁</div>
+  <h2>One last thing…</h2>
+  <p>Whatever this year brings, I hope you never forget how appreciated you are. Keep shining, Gem!</p>
+  <button class="btn" onclick="confetti()">A little birthday magic ✨</button>
+  <p id="magic" aria-live="polite"></p>
+ </section>
+ <footer>Made especially for Gem 💎 · with love, always</footer>
+</main>
+<script>
+const form=document.getElementById('unlockForm');
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ if(document.getElementById('pass').value==='1004'){
+  document.getElementById('lock').classList.add('hidden');
+  document.getElementById('surprise').classList.remove('hidden');
+  window.scrollTo(0,0);
+ }else{document.getElementById('error').textContent='Not quite! Try the secret code again ♡';}
+});
+function confetti(){
+ const symbols=['💖','✨','🎉','💎','🎈','💕'];
+ const box=document.getElementById('magic');
+ box.textContent=Array.from({length:18},()=>symbols[Math.floor(Math.random()*symbols.length)]).join(' ');
+}
+</script>
+</body>
+</html>
